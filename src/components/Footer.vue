@@ -106,11 +106,11 @@ const columns: FooterColumn[] = [
 
 <template>
   <footer
-    class="relative isolate bg-cover bg-center bg-ctp-mantle/75 backdrop-blur-md mx-auto"
+    class="relative isolate bg-cover bg-center bg-[#1E1E2E] mx-auto"
   >
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute inset-0 -z-10 bg-black/50">
+      class="pointer-events-none absolute inset-0 -z-10">
     </div>
     <nav
       aria-label="Footer"
